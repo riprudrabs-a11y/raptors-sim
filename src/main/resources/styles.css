@@ -1,0 +1,94 @@
+.root {
+    -fx-font-family: "Inter", "Segoe UI", sans-serif;
+    -fx-base: #0f1320;
+    -fx-background: #0f1320;
+}
+
+.top-bar, .timeline, .panel {
+    -fx-background-color: #171d2d;
+    -fx-border-color: #30384b;
+}
+
+.top-bar {
+    -fx-border-width: 0 0 1 0;
+}
+
+.brand {
+    -fx-text-fill: #f1f4ff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: #252d3e;
+    -fx-text-fill: #e7ecfa;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+.button.primary {
+    -fx-background-color: #d94b4b;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.panel-title {
+    -fx-text-fill: #f7f8fc;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.list-view {
+    -fx-background-color: transparent;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #c7cede;
+}
+
+.list-cell:selected {
+    -fx-background-color: #75313a;
+    -fx-text-fill: white;
+}
+
+.viewport {
+    -fx-background-color: #353943;
+}
+
+.field-label {
+    -fx-text-fill: #e9edf7;
+    -fx-font-size: 20px;
+    -fx-alignment: center;
+}
+
+.view-cube {
+    -fx-background-color: #202634;
+    -fx-text-fill: #f6f7fb;
+    -fx-padding: 12;
+    -fx-background-radius: 8;
+}
+
+.selected-object {
+    -fx-text-fill: #f0f3fb;
+    -fx-font-weight: bold;
+}
+
+.label, .slider {
+    -fx-text-fill: #cbd2e3;
+}
+
+.track {
+    -fx-min-height: 28;
+    -fx-background-color: #202637;
+    -fx-border-color: #30384b;
+}
+
+.track .label {
+    -fx-padding: 6 10;
+}
+
+.playhead {
+    -fx-background-color: #d94b4b;
+    -fx-max-width: 2;
+}
